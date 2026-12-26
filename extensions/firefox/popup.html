@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tabbit Extension</title>
+    <style>
+      body { font-family: system-ui, sans-serif; width: 250px; margin: 0; padding: 12px; background: #faf8f5; color: #1f2937; }
+      h1 { font-size: 14px; margin: 0 0 8px; }
+      p { font-size: 12px; margin: 4px 0; color: #4b5563; }
+      .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; }
+      .ok { background: #d1fae5; color: #065f46; }
+      .err { background: #fee2e2; color: #991b1b; }
+      button { margin-top: 8px; width: 100%; padding: 6px 10px; border: 0; border-radius: 6px; background: #2d9d78; color: white; font-size: 12px; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <h1>Tabbit Companion</h1>
+    <p>Desktop link: <span id="status-badge" class="badge err">Disconnected</span></p>
+    <p>Active domain: <strong id="active-domain">None</strong></p>
+    <p id="error-text"></p>
+    <button id="reconnect-btn" type="button">Reconnect to Desktop</button>
+    <script src="dist/popup.js"></script>
+  </body>
+</html>

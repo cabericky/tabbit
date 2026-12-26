@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Tabbit Focus Companion",
+  "version": "0.1.0",
+  "description": "Monitors active website domains locally and syncs productivity rules with the Tabbit desktop app.",
+  "permissions": [
+    "tabs",
+    "idle",
+    "alarms",
+    "storage",
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "dist/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Tabbit",
+    "default_popup": "popup.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.html", "dist/blocked.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

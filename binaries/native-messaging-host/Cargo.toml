@@ -1,0 +1,9 @@
+[package]
+name = "tabbit-nm-host"
+version = "0.1.0"
+edition = "2021"
+description = "Native Messaging stdio-to-local-IPC bridge for Tabbit browser extensions"
+
+[dependencies]
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "io-util", "io-std", "sync", "time"] }
